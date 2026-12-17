@@ -1,0 +1,38 @@
+{
+  "channel": "dev",
+  "commit": "7bb4b90",
+  "builtAt": "2026-12-17T06:53:39.108Z",
+  "bundle": {
+    "version": "dev-7bb4b90",
+    "url": "https://matheosali.github.io/appPersonal-updates/dev/bundles/7bb4b90.zip",
+    "file": "bundles/7bb4b90.zip",
+    "checksum": "10252e285fcab1d5d489409baf3049e97e9312099c734617537b4eb898d7c78ee0f847e137ec487ff7a20b159c02d98f3d556189861299b12c35f797051a8f901f2fc7e5def57200a02180aaa21ec56f7727e52991425aade47078dc20784bac56d8821b6988a5ad4b8c9188aec7ff6634c52dda39f073c8e7528daf9e4050a935648676e5dc8e8718e3fb5f668518cdd4dcf3aa957915c1a5379dc936e2d90cf7772848609004528bffa1c5873f49373abf0880fd23ac0f427032b3e4626accc82193afb52852730af3b4fad093e61935798b46232133d5b0682a6bc933c4df80e4a1a290c6fb10a305c08421aa226fe724238b977443520abc0a5ddba95336",
+    "sessionKey": "gvdfMdseLcDrck7XXlx3Qg==:UnX4g+8t2Ft2a0Wx08BYnCDkl4lKYjvMW8GKKIYxiu1tS9xnk5QpdX5WaXnA8zYSulWH/rvdPdb38+ZLUowPNQgJmWwfgPr/ewiWc+2XqjMfJwhTG1Zof+mpGg0GoCbtmPck92LqzyWNVccad2s0aZ5Lea/IOsj2VGC6PxSNbpjksxq0FsvWfYD+I6c3AT32xnZPvFP47EVx5/CbMjKw5XvFFE2pu43dZ595dN8lsEM38z8bpg7XqFSHDJgc785wHN3CuAtJVbkYpjP5Nw1C52V4HI6XrAvJvn1CImAkB7lNiwClGH/b+x5V5CGD6OzDqR253QjUAY9uhWgH8P9mQg=="
+  },
+  "native": {
+    "version": 102,
+    "hash": "33160dfcb7ccc06f317890bc069f6e25cc1be32412e70608266b9dbb17c07341",
+    "apk": {
+      "file": "apks/appPersonal-102.apk",
+      "url": "https://matheosali.github.io/appPersonal-updates/dev/apks/appPersonal-102.apk",
+      "sha256": "285bd4047b61d7e86c4a0fc50dc12dc8caef6d9317209e29e305dba18ffa1c37"
+    }
+  },
+  "history": [
+    {
+      "commit": "7bb4b90",
+      "bundle": "bundles/7bb4b90.zip",
+      "apk": "apks/appPersonal-102.apk"
+    },
+    {
+      "commit": "16b7e24",
+      "bundle": "bundles/16b7e24.zip",
+      "apk": "apks/appPersonal-101.apk"
+    },
+    {
+      "commit": "1409fe6",
+      "bundle": "bundles/1409fe6.zip",
+      "apk": "apks/appPersonal-101.apk"
+    }
+  ]
+}
